@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Ankur Shah
 
-<!--
-**Ankurshah0106/Ankurshah0106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML developer focused on practical systems across deep learning, computer vision, NLP, and applied automation.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building end-to-end AI projects from data preparation to deployment
+- Interested in healthcare AI, voice interfaces, recommendation systems, and robotics
+- Strong focus on clean implementation and reproducible workflows
+
+## Tech Stack
+
+- Languages: Python, Java, SQL
+- AI/ML: TensorFlow, Keras, scikit-learn, pandas, NumPy
+- Domains: Computer Vision, NLP, Time Series, Recommendation Systems
+- Tools: Git, Jupyter, Android Studio
+
+## Featured Projects
+
+- [AI System to Assess Empathy from Eye-Tracking Data](https://github.com/Ankurshah0106/ai-empathy-assessment-eye-tracking)
+- [Real-Time Medical Image Analysis with Deep Learning](https://github.com/Ankurshah0106/Real-Time-Medical-Image-Analysis-with-Deep-Learning)
+- [SpeechRecognizationCar](https://github.com/Ankurshah0106/SpeechRecognizationCar)
+- [archive-chatbot](https://github.com/Ankurshah0106/archive-chatbot)
+
+## GitHub Stats
+
+![Ankur's GitHub stats](https://github-readme-stats.vercel.app/api?username=Ankurshah0106&show_icons=true&theme=default)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ankurshah0106&layout=compact&theme=default)
+
+## Connect
+
+- GitHub: [@Ankurshah0106](https://github.com/Ankurshah0106)
