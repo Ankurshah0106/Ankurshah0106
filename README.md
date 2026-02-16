@@ -41,3 +41,5 @@ AI/ML developer focused on practical systems across deep learning, computer visi
 ## Connect
 
 - GitHub: [@Ankurshah0106](https://github.com/Ankurshah0106)
+- LinkedIn: [ankur-shah-01121998s](https://www.linkedin.com/in/ankur-shah-01121998s/)
+- Website: [gestureflow.co.uk](https://gestureflow.co.uk/)
